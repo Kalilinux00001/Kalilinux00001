@@ -1,7 +1,10 @@
 <div align="center">
 
+<!-- Animated Matrix-rain backdrop/banner (GitHub README does not support CSS background images). -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Digital_rain_animation_big_letters_green_and_white.gif" alt="Animated green Matrix digital rain" width="100%" />
+
 <!-- MATRIX RAIN HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:003B00&height=150&section=header&text=RA4NYX&fontSize=55&fontColor=00FF41&animation=fadeIn&stroke=00FF41&strokeWidth=2" alt="Matrix-style header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:003B00&height=150&section=header&text=RA4NYX&fontSize=55&fontColor=00FF41&animation=fadeIn&stroke=00FF41&strokeWidth=2" alt="RA4NYX Matrix-style header" />
 
 ```text
 ╔══════════════════════════════════════════════════════════╗
