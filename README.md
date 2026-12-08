@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- MATRIX RAIN HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:003B00&height=150&section=header&text=KALILINUX00001&fontSize=55&fontColor=00FF41&animation=fadeIn&stroke=00FF41&strokeWidth=2" alt="Matrix-style header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:003B00&height=150&section=header&text=RA4NYX&fontSize=55&fontColor=00FF41&animation=fadeIn&stroke=00FF41&strokeWidth=2" alt="Matrix-style header" />
 
 ```text
 ╔══════════════════════════════════════════════════════════╗
-║  SYSTEM:// Kalilinux00001                               ║
-║  STATUS:// [ ONLINE ]                                   ║
-║  THE_MATRIX_HAS_YOU                                     ║
+║  SYSTEM:// RA4NYX                                        ║
+║  STATUS:// [ ONLINE ]                                    ║
+║  THE_MATRIX_HAS_YOU                                      ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
@@ -18,7 +18,7 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> `> whoami`
 
 ```bash
-$ user = Kalilinux00001
+$ user = RA4NYX
 $ role = "Cybersecurity & Linux Enthusiast"
 $ mission = "Learn the system. Understand the network. Build securely."
 $ motto = "Stay curious. Stay ethical. Keep hacking."
