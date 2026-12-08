@@ -7,11 +7,11 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:003B00&height=150&section=header&text=RA4NYX&fontSize=55&fontColor=00FF41&animation=fadeIn&stroke=00FF41&strokeWidth=2" alt="RA4NYX Matrix-style header" />
 
 ```text
-╔══════════════════════════════════════════════════════════╗
-║  SYSTEM:// RA4NYX                                        ║
-║  STATUS:// [ ONLINE ]                                    ║
-║  THE_MATRIX_HAS_YOU                                      ║
-╚══════════════════════════════════════════════════════════╝
+                                                 ╔══════════════════════════════════════════════════════════╗
+                                                 ║  SYSTEM:// RA4NYX                                        ║
+                                                 ║  STATUS:// [ ONLINE ]                                    ║
+                                                 ║  THE_MATRIX_HAS_YOU                                      ║
+                                                 ╚══════════════════════════════════════════════════════════╝
 ```
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;Linux+Explorer;Ethical+Hacker+in+Training;Code.+Break.+Learn.+Repeat.)](https://git.io/typing-svg)
